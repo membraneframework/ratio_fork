@@ -2,7 +2,7 @@
 
 [![Hex.pm](https://img.shields.io/hexpm/v/ratio_fork.svg)](https://hex.pm/packages/ratio_fork)
 [![API Docs](https://img.shields.io/badge/api-docs-yellow.svg?style=flat)](https://hexdocs.pm/ratio_fork)
-[![CI](https://github.com/membraneframework-labs/ratio_fork/actions/workflows/ci.yml/badge.svg)](https://github.com/membraneframework-labs/ratio_fork/actions/workflows/ci.yml)
+[![CI](https://github.com/membraneframework/ratio_fork/actions/workflows/ci.yml/badge.svg)](https://github.com/membraneframework/ratio_fork/actions/workflows/ci.yml)
 
 `ratio_fork` 4.0.1 is a copy of [`ratio`](https://hex.pm/packages/ratio) 4.0.1 that works with Decimal 1.6 to 3.x.
 `ratio` 4.0.1 caps Decimal below 3, so projects that depend on it can't use Decimal 3 without an override.

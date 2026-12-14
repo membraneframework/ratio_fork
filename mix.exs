@@ -2,7 +2,7 @@ defmodule RatioFork.MixProject do
   use Mix.Project
 
   @version "4.0.1"
-  @github_url "https://github.com/membraneframework-labs/ratio_fork"
+  @github_url "https://github.com/membraneframework/ratio_fork"
 
   def project do
     [
